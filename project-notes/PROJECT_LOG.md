@@ -1,3 +1,4 @@
+[Project Log.docx](https://github.com/user-attachments/files/35537397/Project.Log.docx)
 # Project log
 
 Keep this up to date as you go — a few lines per work session is enough. It's much harder to reconstruct at the end.
