@@ -1,3 +1,4 @@
+[Business Case.docx](https://github.com/user-attachments/files/35536841/Business.Case.docx)
 # Business case
 
 Your prototype shows *what* the product looks like. This document explains *why* it could become a business. Answer in your own words and refer to course concepts by name. See the term project brief on Moodle for length and grading.
